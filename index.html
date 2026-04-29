@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>RAHUL TOSS FIXER</title>
+<title>ALL ROUNDER SARKAR Official</title>
 
 <!-- META PIXEL -->
 <script>
@@ -19,130 +19,93 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)
 }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
 
-fbq('init', '1265282839024084');
+// YOUR NEW PIXEL ID
+fbq('init', '2009666809876899');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent');
 </script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2009666809876899&ev=PageView&noscript=1"/>
+</noscript>
 
 <script src="https://cdn.tailwindcss.com"></script>
 
 <style>
 body{
-margin:0;
+background:#0f172a;
 font-family:sans-serif;
-background:linear-gradient(to bottom,#020617,#0f172a);
-color:white;
+margin:0;
 }
-
-/* FULL SCREEN */
-.main{
-height:100vh;
-display:flex;
-flex-direction:column;
-justify-content:space-between;
-padding:20px;
-}
-
-/* TITLE */
 .title{
-font-size:28px;
-font-weight:900;
-color:#facc15;
-text-align:center;
+font-size:2.2rem;
+font-weight:800;
+color:#fff200;
 }
-
-/* CARD */
-.card{
-background:#111827;
-padding:20px;
-border-radius:16px;
-text-align:center;
-margin-top:15px;
-box-shadow:0 10px 25px rgba(0,0,0,0.5);
-}
-
-/* BUTTON */
-.btn{
-display:block;
-width:100%;
-padding:16px;
-border-radius:12px;
+.subtitle{
+color:#ffb300;
 font-weight:bold;
-text-align:center;
-margin-top:15px;
-transition:0.2s;
 }
-
-.btn1{ background:#22c55e; }
-.btn2{ background:#2563eb; }
-
-.btn:hover{
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.08)}
+100%{transform:scale(1)}
+}
+.telegrambtn{
+animation:pulse 1.5s infinite;
+transition:0.3s;
+}
+.telegrambtn:hover{
 transform:scale(1.05);
 }
-
-/* BADGE */
-.badge{
-background:#ef4444;
-padding:5px 10px;
-border-radius:20px;
-font-size:12px;
-display:inline-block;
-margin-top:8px;
-}
-
-/* DISCLAIMER */
-.disclaimer{
-font-size:11px;
-color:#9ca3af;
-text-align:center;
-margin-top:15px;
-line-height:1.4;
+.hurry{
+animation:pulse 1s infinite;
+color:#ff4444;
+font-weight:bold;
 }
 </style>
 
 </head>
 
-<body>
+<body class="flex items-center justify-center min-h-screen text-center text-white px-6">
 
-<div class="main">
-
-<!-- TOP -->
-<div>
-<h1 class="title">RAHUL TOSS FIXER</h1>
-
-<div class="text-center mt-2">
-<span class="badge">🔥 LIMITED ACCESS</span>
-</div>
-
-<div class="text-center mt-3 text-lg">
-⏳ Join Fast: <span id="countdown" class="text-yellow-300 font-bold">30</span>s
-</div>
-
-<div class="card">
-<p class="text-lg font-semibold">📢 Daily Toss Updates</p>
-<p class="text-sm mt-2">High Accuracy • Instant Access 👇</p>
-</div>
-</div>
-
-<!-- BUTTONS -->
 <div>
 
-<a href="https://t.me/+BZMHSu-IhjFlZjll" id="btn1">
-<div class="btn btn1">JOIN NOW 🚀</div>
-</a>
+<h1 class="title">ALL ROUNDER SARKAR</h1>
+<p class="subtitle">(Official Telegram)</p>
 
-<a href="https://t.me/+BZMHSu-IhjFlZjll" id="btn2">
-<div class="btn btn2">GET ACCESS ⚡</div>
-</a>
+<div class="mt-6 text-xl flex justify-center gap-2">
+<span class="hurry">Join Now</span>
+<span id="countdown" class="text-yellow-400 text-2xl font-bold">30</span>
+<span>Sec Left</span>
+</div>
 
-<p class="disclaimer">
-⚠️ This page is for informational purposes only.  
-We do not guarantee any results, profits, or accuracy.  
-Users should act at their own discretion.  
-This page follows advertising guidelines and avoids misleading claims.
+<div class="mt-6 text-lg">
+<span class="text-red-500 text-3xl font-bold">Top</span>
+<span class="bg-gray-700 px-3 py-1 rounded">Updates</span>
+</div>
+
+<p class="mt-4 text-sm font-semibold">
+Daily Updates Join Karo 👇
 </p>
 
+<div class="mt-10">
+<a href="https://t.me/+wiccIZ7vVGxjMzg1" id="joinBtn">
+<button class="telegrambtn px-6 py-4 rounded-lg font-bold text-white shadow-lg border-b-4 border-red-500"
+style="background:linear-gradient(45deg,#00f2ff,#0099ff);">
+JOIN TELEGRAM CHANNEL
+</button>
+</a>
 </div>
+
+<p class="mt-6 text-sm uppercase font-semibold">
+🔥 ALL ROUNDER SARKAR <br>
+UPDATES COMMUNITY 👑
+</p>
+
+<p class="text-[10px] mt-5 text-gray-400">
+For educational purposes only • No guarantee
+</p>
 
 </div>
 
@@ -153,39 +116,36 @@ let leadTracked = false;
 
 const countdown = document.getElementById("countdown");
 
+// TIMER
 const timer = setInterval(() => {
-timeLeft--;
 countdown.innerText = timeLeft;
+timeLeft--;
 
-if(timeLeft === 5 && !leadTracked){
-   fbq('track', 'Lead', {
-     content_name: 'Telegram Join',
-     value: 1,
-     currency: 'INR'
-   });
-   leadTracked = true;
+if(timeLeft === 5){
+   if(!leadTracked){
+      fbq('track', 'Lead');
+      leadTracked = true;
+   }
 }
 
 if(timeLeft < 0){
 clearInterval(timer);
-window.location.href = "https://t.me/+BZMHSu-IhjFlZjll";
+
+// delay redirect for pixel
+setTimeout(()=>{
+window.location.href = "https://t.me/+wiccIZ7vVGxjMzg1";
+},1000);
+
 }
 },1000);
 
-/* TRACKING */
-function trackLead(){
+// BUTTON CLICK TRACK
+document.getElementById("joinBtn").addEventListener("click", () => {
 if(!leadTracked){
-fbq('track', 'Lead', {
-  content_name: 'Telegram Join',
-  value: 1,
-  currency: 'INR'
-});
+fbq('track', 'Lead');
 leadTracked = true;
 }
-}
-
-document.getElementById("btn1").onclick = trackLead;
-document.getElementById("btn2").onclick = trackLead;
+});
 
 </script>
 
